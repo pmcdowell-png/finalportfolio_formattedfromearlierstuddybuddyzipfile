@@ -1,2 +1,52 @@
+/* GLOBAL SETTINGS */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #333;
+}
 
-/* COGS3 studyBuddy specific styles go here. */
+/* NAVIGATION */
+.navbar-brand {
+    color: #2c3e50 !important; /* Dark Slate */
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #555 !important;
+}
+
+.nav-link:hover {
+    color: #4169E1 !important; /* Royal Blue on hover */
+}
+
+.homegall-section {
+    position: relative;
+    /* Added the linear gradient overlay + the new image path */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/homegall.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Full viewport height */
+    width: 100%;
+}
+
+/* ROYAL BLUE BUTTON */
+/* Customized specifically for the Resume button */
+.btn-royal-blue {
+    background-color: #4169E1; /* Royal Blue Hex */
+    color: white;
+    border: 2px solid #4169E1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.25rem; /* Bigger font */
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-royal-blue:hover {
+    background-color: #3151b5; /* Slightly darker blue on hover */
+    border-color: #3151b5;
+    color: white;
+    transform: translateY(-2px); /* Subtle lift effect */
+}
+
+
+
