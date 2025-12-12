@@ -1,65 +1,73 @@
+/* File: js/main.js
+   Description: ES6 compliant scripts for smooth scrolling and form handling.
+*/
 
+// UPPER_CASE constant for scroll offset calculation
+const NAVBAR_HEIGHT_OFFSET = 70;
 
-
-// UPPER_CASE constant used for configuration
-const SCROLL_OFFSET_VALUE = 70;
-
-// camelCase function for initializing event listeners
-function initPortfolioEvents() {
+/* Function: initPortfolio functionality
+   Uses camelCase convention.
+   Sets up event listeners for the single-page application.
+*/
+const initPortfolioFunctionality = () => {
     
-    // 1. Handle Smooth Scrolling for Navbar Links
-    // Only using $ or letters in variable names
-    const $navLinks = document.querySelectorAll('a[href^="#"]');
+    // --- 1. Smooth Scrolling for Navbar ---
+    // Select only links that start with # (anchor links)
+    const $anchorLinks = document.querySelectorAll('a[href^="#"]');
 
-    $navLinks.forEach(link => {
+    $anchorLinks.forEach(link => {
         link.addEventListener('click', function(e) {
-            // Prevent default jump-to behavior
+            // Prevent default instant jump
             e.preventDefault();
 
-            // Get the target section ID (e.g., #portfolio)
+            // Get target ID (e.g., #portfolio)
             const targetId = this.getAttribute('href');
             const targetElement = document.querySelector(targetId);
 
             if (targetElement) {
-                // Calculate position accounting for fixed header
+                // Calculate position relative to top of document
                 const elementPosition = targetElement.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.pageYOffset - SCROLL_OFFSET_VALUE;
+                // Subtract navbar height so the header isn't covered
+                const offsetPosition = elementPosition + window.pageYOffset - NAVBAR_HEIGHT_OFFSET;
 
+                // Perform the smooth scroll
                 window.scrollTo({
                     top: offsetPosition,
                     behavior: 'smooth'
                 });
 
-                // Close mobile menu if open upon click
+                // Automatically close mobile menu after clicking a link (Bootstrap dependency)
                 $('.navbar-collapse').collapse('hide');
             }
         });
     });
 
-    // 2. Handle Contact Form Submission Confirmation
+    // --- 2. Contact Form Handling stub ---
     const contactForm = document.getElementById('contactForm');
-    const feedbackMessage = document.getElementById('formFeedback');
+    const feedbackBox = document.getElementById('formFeedback');
 
+    // Only run if form exists on page
     if (contactForm) {
         contactForm.addEventListener('submit', (e) => {
-            // Stop actual form submission refresh
+            // Prevent actual browser submission/refresh
             e.preventDefault();
             
-            // Show the hidden confirmation message
-            feedbackMessage.style.display = 'block';
+            // Show success message
+            feedbackBox.style.display = 'block';
             
-            // Clear the form inputs
+            // Clear form inputs
             contactForm.reset();
 
-            // Hide message after 4 seconds
+            // Hide message after 5 seconds using arrow function
             setTimeout(() => {
-                 feedbackMessage.style.display = 'none';
-            }, 4000);
+                 feedbackBox.style.display = 'none';
+            }, 5000);
         });
     }
 }
 
-// Initialize scripts when DOM is ready using ES6 arrow function
+// Initialize scripts when DOM is fully loaded
 document.addEventListener('DOMContentLoaded', () => {
-    initPortfolioEvents();
+    initPortfolioFunctionality();
 });
+
