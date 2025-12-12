@@ -1,52 +1,101 @@
-/* GLOBAL SETTINGS */
-body {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    color: #333;
+/* --- css variables or global settings --- */
+:root {
+    --royal-blue: #4169E1; /* The specific royal blue requested */
+    --dark-slate: #2c3e50; /* Sophisticated dark grey/blue for headers */
+    --header-font: 'Montserrat', sans-serif; /* Bold, modern font for headers */
+    --body-font: 'Open Sans', sans-serif; /* Clean, readable font for body text */
 }
 
-/* NAVIGATION */
+body {
+    font-family: var(--body-font);
+    color: #333;
+    /* Padding required so the fixed navbar doesn't cover content */
+    padding-top: 60px; 
+}
+
+/* Applying header font to specific tags */
+h1, h2, h3, h4, .navbar-brand, .btn {
+    font-family: var(--header-font);
+}
+
+/* --- NAVBAR STYLING --- */
 .navbar-brand {
-    color: #2c3e50 !important; /* Dark Slate */
+    font-size: 1.5rem;
+    color: var(--dark-slate) !important;
     letter-spacing: 0.5px;
 }
 
-.nav-link {
-    color: #555 !important;
+/* Menu links should be centered */
+.nav-custom-link {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: #555 !important; /* Less bold color */
+    padding: 0 15px !important;
+    transition: color 0.3s ease;
 }
 
-.nav-link:hover {
-    color: #4169E1 !important; /* Royal Blue on hover */
+/* Hover state and active state for links from w3 schools website */
+.nav-custom-link:hover, .navbar-nav .active > .nav-link {
+    color: var(--royal-blue) !important;
 }
 
-.homegall-section {
+/* --- Background section --- */
+.hero-section {
     position: relative;
-    /* Added the linear gradient overlay + the new image path */
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/homegall.png');
+    background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('../images/homegall.png');
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    height: 100vh; /* Full viewport height */
-    width: 100%;
+    /* Takes up 95% of viewport height */
+    height: 95vh; 
 }
 
-/* ROYAL BLUE BUTTON */
-/* Customized specifically for the Resume button */
-.btn-royal-blue {
-    background-color: #4169E1; /* Royal Blue Hex */
-    color: white;
-    border: 2px solid #4169E1;
+/* --- general headers trying to be sophisticated and professional --- */
+.section-heading {
+    color: var(--dark-slate);
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
-    font-size: 1.25rem; /* Bigger font */
-    transition: all 0.3s ease-in-out;
+}
+
+.project-title {
+    font-weight: 600;
+    color: var(--dark-slate);
+}
+
+/* Royal Blue Button Style */
+.btn-royal-blue {
+    background-color: var(--royal-blue);
+    border-color: var(--royal-blue);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
 }
 
 .btn-royal-blue:hover {
-    background-color: #3151b5; /* Slightly darker blue on hover */
-    border-color: #3151b5;
-    color: white;
+    background-color: #2c4ba8; /* Slightly darker on hover */
     transform: translateY(-2px); /* Subtle lift effect */
+    color: white;
 }
 
+/* Project Image Styling */
+.project-img {
+    height: 220px;/
+    width: 100%;
+    object-fit: cover; /* Ensures image fills the box without stretching */
+    transition: transform 0.3s ease;
+    border: 1px solid #ddd;
+}
 
+/* Zoom effect on hover */
+.project-img:hover {
+    transform: scale(1.03); 
+}
+
+/* Testimonial left border accent */
+.border-left-royal {
+    border-left: 5px solid var(--royal-blue);
+}
 

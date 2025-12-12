@@ -1,9 +1,11 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panalee McDowell’s  Portfolio</title>
+    <title>Panalee McDowell | Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
     
@@ -11,45 +13,180 @@
     
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body data-spy="scroll" data-target="#mainNav" data-offset="70">
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand font-weight-bold" href="#">Panalee McDowell</a>
+
+    <nav id="mainNav" class="navbar navbar-expand-md navbar-light bg-white fixed-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand font-weight-bold pl-3" href="#home">Panalee McDowell</a>
             
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto">
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto">
                     <li class="nav-item">
-                        <a class="nav-link font-weight-bold" href="john-doe-resume.pdf" target="_blank">Resume</a>
+                        <a class="nav-link nav-custom-link" href="#home">About</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                        <a class="nav-link nav-custom-link" href="#portfolio">Portfolio</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                        <a class="nav-link nav-custom-link" href="CV_Panalee.pdf#page=1" target="_blank">Resume</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="homegall-section d-flex align-items-center justify-content-center text-center">
+
+    <header id="home" class="hero-section d-flex align-items-center justify-content-center text-center">
         <div class="container">
-            <h1 class="display-3 text-white font-weight-bold">About</h1>
+            <h1 class="display-4 text-white font-weight-bold">About Me</h1>
             
-            <p class="lead text-white mb-4">
-                I am a dedicated business economics student creating immersive data gathering experiences with a focus on statistical analysis and consulting.
+            <p class="lead text-white mb-5 col-lg-8 mx-auto">
+                I am a passionate professional dedicated to creating meaningful analyses and digital experiences.
             </p>
             
-            <a href="john-doe-resume.pdf" target="_blank" class="btn btn-royal-blue btn-lg px-5 py-3 font-weight-bold shadow">
+            <a href="CV_Panalee.pdf#page=1" target="_blank" class="btn btn-royal-blue btn-lg px-5 py-3 font-weight-bold shadow">
                 VIEW RESUME
             </a>
         </div>
     </header>
+
+
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-heading mb-5">Projects</h2>
+            
+            <div class="row">
+                <div class="col-md-6 mb-5 text-center">
+                    <h3 class="project-title">Argovis Project</h3>
+                    <img src="images/forargovis.jpg" alt="Argovis Project" class="img-fluid rounded mb-3 project-img shadow">
+                    <br>
+                    <a href="project_pdfs/argovis.pdf" target="_blank" class="btn btn-outline-dark mb-2">Click here to view project</a>
+                    <p class="text-muted small">
+                        Brief description of the Argovis data project goes here.
+                    </p>
+                </div>
+
+
+                <div class="col-md-6 mb-5 text-center">
+                    <h3 class="project-title">Financial Analysis I</h3>
+                    <img src="images/forfinan1.jpg" alt="Financial Analysis 1" class="img-fluid rounded mb-3 project-img shadow">
+                    <br>
+                    <a href="project_pdfs/finanalysis1.pdf" target="_blank" class="btn btn-outline-dark mb-2">Click here to view project</a>
+                    <p class="text-muted small">
+                        Brief description of the first financial analysis report.
+                    </p>
+                </div>
+
+
+                <div class="col-md-6 mb-5 text-center">
+                    <h3 class="project-title">Financial Analysis III</h3>
+                    <img src="images/forfinan3.jpg" alt="Financial Analysis 3" class="img-fluid rounded mb-3 project-img shadow">
+                    <br>
+                    <a href="project_pdfs/finanalysis3.pdf" target="_blank" class="btn btn-outline-dark mb-2">Click here to view project</a>
+                    <p class="text-muted small">
+                        Brief description of the third financial analysis report.
+                    </p>
+                </div>
+
+
+                <div class="col-md-6 mb-5 text-center">
+                    <h3 class="project-title">Second Financial Analysis</h3>
+                    <img src="images/forfinan2.jpg" alt="2nd Financial Analysis" class="img-fluid rounded mb-3 project-img shadow">
+                    <br>
+                    <a href="project_pdfs/2ndfinancialanalysis.pdf" target="_blank" class="btn btn-outline-dark mb-2">Click here to view project</a>
+                    <p class="text-muted small">
+                        Brief description of the second financial analysis report.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-heading text-center mb-4">Testimonials</h2>
+            
+            <div class="row mb-5">
+                <div class="col-md-6 mb-3">
+                    <blockquote class="blockquote bg-light p-4 rounded border-left-royal">
+                        <p class="mb-0">"Click here to edit and write testimonial one text."</p>
+                        <footer class="blockquote-footer">Author Name, Title</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <blockquote class="blockquote bg-light p-4 rounded border-left-royal">
+                        <p class="mb-0">"Click here to edit and write testimonial two text."</p>
+                        <footer class="blockquote-footer">Author Name, Title</footer>
+                    </blockquote>
+                </div>
+            </div>
+
+
+            <div class="row mt-5">
+                <div class="col-md-6">
+                     <h2 class="section-heading mb-3">Education</h2>
+                     <ul class="list-unstyled text-muted">
+                        <li><strong>University Name</strong><br>Degree / Major Name<br>Year</li>
+                     </ul>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-heading mb-3">Current Toolkit</h2>
+                    <p class="text-muted">Example: Excel, Python, SQL, Tableau, HTML/CSS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Get In Touch</h2>
+            
+            <div class="row">
+                <div class="col-md-6 mx-auto mb-5">
+                    <div class="card text-dark shadow-lg p-4">
+                        <h4 class="mb-3">Request an Appointment</h4>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="userEmail">Your Email Address</label>
+                                <input type="email" class="form-control" id="userEmail" placeholder="name@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userMessage">Reason for Appointment</label>
+                                <textarea class="form-control" id="userMessage" rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-royal-blue btn-block">Send Request</button>
+                        </form>
+                        <div id="formFeedback" class="alert alert-success mt-3" style="display:none;">
+                            Thanks! We have received your request and will confirm shortly.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="text-center mt-4 pt-4 border-top border-secondary">
+                <div class="mb-3">
+                    <span class="mx-3"><i class="fas fa-envelope mr-2"></i> panalee@example.com</span>
+                    <span class="mx-3"><i class="fas fa-phone mr-2"></i> (555) 123-4567</span>
+                </div>
+                <div>
+                     <a href="https://linkedin.com/in/yourprofile" class="text-white mx-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                </div>
+                <p class="small text-muted mt-3">&copy; 2025 Panalee McDowell.</p>
+            </div>
+        </div>
+    </section>
+
+
+
 
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
@@ -58,3 +195,6 @@
     <script src="js/main.js"></script>
 </body>
 </html>
+
+
+
